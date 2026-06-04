@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="d7bc665f-4543-4278-84df-60c2297e81c6" name="pom2.0">
+        <fileTransfer accessType="SFTP" host="202.199.6.131" port="22" sshConfigId="c26b0ccd-1563-4559-8d74-629cb6ef8d2c" sshConfig="yyx@202.199.6.131:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="3a4929aa-6c10-44e3-afa1-4111429c2601" name="zude">
+        <fileTransfer accessType="SFTP" host="region-46.seetacloud.com" port="32241" sshConfigId="119e5a07-13ce-42f2-ae72-9af000131c66" sshConfig="root@region-46.seetacloud.com:32241 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="3d639d2d-a109-43bf-a963-7bd1c644041e" name="A800">
+        <fileTransfer accessType="SFTP" host="connect.nma1.seetacloud.com" port="13121" sshConfigId="cf0a6421-8bf0-4e2b-925b-e11d2d6c710f" sshConfig="A800">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="cc8f6762-2257-410d-ab6c-63fd23e100cb" name="3090">
+        <fileTransfer accessType="SFTP" host="connect.nmb2.seetacloud.com" port="34244" sshConfigId="b5f10e59-1829-441c-aa5c-fdfecf4089e4" sshConfig="3090">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
